@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>yakahosu — мотоциклы: сервис, аренда, туры</title>
+  <meta name="description" content="yakahosu — всё о мотоциклах: аренда, сервис, эвакуатор, обучение, мото-туры.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container header__inner">
+    <a href="index.html" class="logo">yaka<span>hosu</span></a>
+    <nav class="nav" id="nav">
+      <a href="index.html">Главная</a>
+      <a href="rental.html">Аренда</a>
+      <a href="services.html">Услуги</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <h1>Твой мотоцикл ждёт</h1>
+    <p>Аренда, сервис, эвакуатор, обучение и мото-туры — всё в одном месте.</p>
+    <div class="hero__actions">
+      <a href="rental.html" class="btn btn--primary">Арендовать</a>
+      <a href="services.html" class="btn btn--ghost">Все услуги</a>
+    </div>
+  </div>
+</section>
+
+<section class="features container">
+  <h2 class="section-title">Что мы делаем</h2>
+  <div class="grid">
+    <a href="rental.html" class="card">
+      <div class="card__icon">🏍️</div>
+      <h3>Аренда</h3>
+      <p>Спортбайки, нейкеды, круизеры — от 2 500 ₽/сутки.</p>
+    </a>
+    <a href="services.html#service" class="card">
+      <div class="card__icon">🔧</div>
+      <h3>Сервис</h3>
+      <p>ТО, ремонт, диагностика, подготовка к сезону.</p>
+    </a>
+    <a href="services.html#evacuator" class="card">
+      <div class="card__icon">🚚</div>
+      <h3>Эвакуатор</h3>
+      <p>Вытащим мотоцикл 24/7 в любую точку города.</p>
+    </a>
+    <a href="services.html#school" class="card">
+      <div class="card__icon">🎓</div>
+      <h3>Обучение</h3>
+      <p>Курсы для новичков и повышение навыков.</p>
+    </a>
+    <a href="services.html#tours" class="card">
+      <div class="card__icon">🗺️</div>
+      <h3>Мото-туры</h3>
+      <p>Выходные в горах и многодневные маршруты.</p>
+    </a>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="container">
+    <h2>Готов к сезону?</h2>
+    <p>Оставь заявку — подберём мотоцикл и ответим на вопросы.</p>
+    <a href="#contacts" class="btn btn--primary">Оставить заявку</a>
+  </div>
+</section>
+
+<section class="container contacts" id="contacts">
+  <h2 class="section-title">Контакты</h2>
+  <div class="contacts__grid">
+    <div>
+      <p><strong>Адрес:</strong> г. Москва, ул. Мотоциклетная, 1</p>
+      <p><strong>Телефон:</strong> <a href="tel:+79000000000">+7 (900) 000-00-00</a></p>
+      <p><strong>Email:</strong> <a href="mailto:info@yakahosu.ru">info@yakahosu.ru</a></p>
+    </div>
+    <form class="form" id="callbackForm">
+      <input type="text" name="name" placeholder="Ваше имя" required>
+      <input type="tel" name="phone" placeholder="Телефон" required>
+      <textarea name="message" placeholder="Сообщение (необязательно)" rows="3"></textarea>
+      <button type="submit" class="btn btn--primary">Отправить</button>
+      <p class="form__msg" id="formMsg"></p>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <span>© <span id="year"></span> yakahosu</span>
+    <span>Мотоциклы — это стиль жизни</span>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
