@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты — YAKAHOSU</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Murecho:wght@400;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container header__inner">
+    <a href="index.html" class="logo" aria-label="YAKAHOSU — на главную">
+      YAKA<span class="logo__o" aria-hidden="true"><span class="logo__sun"></span></span>HOSU
+    </a>
+    <nav class="nav" id="nav">
+      <a href="index.html">Главная</a>
+      <a href="services.html">Услуги</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<section class="page-head">
+  <div class="container">
+    <h1>Контакты</h1>
+    <p>Оставьте заявку — ответим и всё расскажем.</p>
+  </div>
+</section>
+
+<section class="container contacts">
+  <div class="contacts__grid">
+    <div>
+      <p><strong>Адрес:</strong> г. Москва, ул. Мотоциклетная, 1</p>
+      <p><strong>Телефон:</strong> <a href="tel:+79000000000">+7 (900) 000-00-00</a></p>
+      <p><strong>Email:</strong> <a href="mailto:info@yakahosu.ru">info@yakahosu.ru</a></p>
+      <p>Подберём мотоцикл, запишем на ТО или расскажем
+         про практику с инструктором.</p>
+    </div>
+    <form class="form" id="callbackForm" action="https://formspree.io/f/xdezogny" method="POST">
+      <input type="text" name="name" placeholder="Ваше имя" required>
+      <input type="tel" name="phone" placeholder="Телефон" required>
+      <textarea name="message" placeholder="Сообщение (необязательно)" rows="3"></textarea>
+      <button type="submit" class="btn btn--primary">Отправить</button>
+      <p class="form__msg" id="formMsg"></p>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <span>© <span id="year"></span> YAKAHOSU</span>
+    <span>Сервис · Аренда · Практика · Эвакуатор · Туры</span>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
